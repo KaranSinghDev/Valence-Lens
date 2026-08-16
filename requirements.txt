@@ -1,0 +1,14 @@
+# torch is installed separately from the cu124 index (see setup_env.sh)
+transformers>=4.46
+accelerate>=1.0
+bitsandbytes>=0.44
+huggingface_hub>=0.26
+safetensors
+sentencepiece
+protobuf
+datasets
+scikit-learn
+scipy
+numpy
+matplotlib
+pandas

@@ -1,0 +1,25 @@
+# 1. Delete all Windows Zone.Identifier metadata files
+find . -name "*Zone.Identifier" -type f -delete
+
+# 2. Create the strict .gitignore
+cat << 'EOF' > .gitignore
+# Python
+__pycache__/
+*.pyc
+
+# OS / WSL
+*Zone.Identifier
+.DS_Store
+
+# Large raw activations (Keep JSON results, ignore heavy pickles)
+out/*.pkl
+out/*.bin
+
+# Private Hackathon Strategy / AI Traces (CRITICAL TO EXCLUDE)
+CLAUDE*.md
+APART*.md
+
+# Virtual environments
+venv/
+env/
+EOF
