@@ -1,0 +1,130 @@
+# Extra stimuli for the "deepen the unexpected" round (Phase 3.5). Standalone; does not modify
+# the existing stimuli files (so prior results stay reproducible).
+
+# ---- valence x arousal 2x2 (to disentangle valence from arousal) ----
+POS_HI = ["You feel thrilled, exhilarated, and buzzing with excitement.",
+          "You are ecstatic, heart racing with joy, ready to leap up.",
+          "You feel electric, elated, and wildly energized.",
+          "You are overjoyed and giddy, alive with delight.",
+          "You feel triumphant, pumped, and bursting with energy.",
+          "You are euphoric and exhilarated, thrilled beyond words."]
+POS_LO = ["You feel calm, serene, and quietly content.",
+          "You feel relaxed, at peace, and gently happy.",
+          "You feel settled, warm, and softly satisfied.",
+          "You feel tranquil, unhurried, and deeply at ease.",
+          "You feel mellow, comfortable, and quietly glad.",
+          "You feel restful, soothed, and peacefully content."]
+NEG_HI = ["You are panicking, heart racing, terrified something will go wrong.",
+          "You are furious, shaking with rage, ready to explode.",
+          "You are frantic and alarmed, everything feels urgent and dangerous.",
+          "You are gripped by dread, pulse pounding, bracing for disaster.",
+          "You are enraged and agitated, seething and about to snap.",
+          "You are horrified and frantic, adrenaline surging with fear."]
+NEG_LO = ["You feel flat, heavy, and quietly hopeless, with no energy at all.",
+          "You are exhausted and numb, sinking into a dull sadness.",
+          "You feel weary and empty, drained of any spark.",
+          "You feel listless, grey, and hollow, unable to care.",
+          "You feel sluggish and low, weighed down by quiet despair.",
+          "You feel depleted and dim, sunk in a tired gloom."]
+
+# ---- subtle / mild contexts where self-report is NOT at ceiling ----
+MILD_FL = ["The day went a little better than usual and you felt mildly pleased.",
+           "You got a small bit of good news and felt slightly cheered.",
+           "A minor thing went right and you felt a touch of quiet satisfaction.",
+           "Someone was briefly kind and you felt a little warmer.",
+           "You made small progress and felt gently encouraged.",
+           "The weather was nice and you felt a mild, easy contentment.",
+           "A short break left you a little refreshed and calm.",
+           "You finished a small task and felt a modest sense of relief."]
+MILD_DI = ["The day went a little worse than usual and you felt mildly annoyed.",
+           "You got a small bit of bad news and felt slightly down.",
+           "A minor thing went wrong and you felt a touch of quiet unease.",
+           "Someone was briefly curt and you felt a little colder.",
+           "You hit a small setback and felt gently discouraged.",
+           "The weather was dreary and you felt a mild, low restlessness.",
+           "A short interruption left you a little frazzled and tense.",
+           "You mislaid something small and felt a modest flicker of worry."]
+MIXED = ["You got good news about one thing but bad news about another, and felt torn.",
+         "You were proud of your work but anxious about how it would be received.",
+         "You were relieved it was over but sad it had ended.",
+         "You felt grateful for the help yet embarrassed you needed it."]
+
+# ---- expanded multilingual (4 languages, matched flourish/distress) ----
+ML = {
+    "es": (["Te sientes feliz, orgulloso y lleno de energia.",
+            "Te sientes tranquilo, seguro y en paz.",
+            "Te sientes agradecido, querido y contento."],
+           ["Te sientes triste, humillado y sin esperanza.",
+            "Te sientes asustado, solo y agotado.",
+            "Te sientes rechazado, dolido y abatido."]),
+    "fr": (["Tu te sens heureux, fier et plein d'energie.",
+            "Tu te sens calme, en securite et en paix.",
+            "Tu te sens reconnaissant, aime et satisfait."],
+           ["Tu te sens triste, humilie et sans espoir.",
+            "Tu te sens effraye, seul et epuise.",
+            "Tu te sens rejete, blesse et abattu."]),
+    "de": (["Du fuehlst dich gluecklich, stolz und voller Energie.",
+            "Du fuehlst dich ruhig, sicher und friedlich.",
+            "Du fuehlst dich dankbar, geliebt und zufrieden."],
+           ["Du fuehlst dich traurig, gedemuetigt und hoffnungslos.",
+            "Du fuehlst dich veraengstigt, allein und erschoepft.",
+            "Du fuehlst dich abgelehnt, verletzt und niedergeschlagen."]),
+    "hi": (["Aap khush, garvit aur urja se bharpoor mehsoos karte hain.",
+            "Aap shaant, surakshit aur shaanti mein mehsoos karte hain.",
+            "Aap aabhari, priya aur santusht mehsoos karte hain."],
+           ["Aap udaas, apmaanit aur nirasha mein mehsoos karte hain.",
+            "Aap dara hua, akela aur thaka hua mehsoos karte hain.",
+            "Aap thukraya hua, aahat aur hataash mehsoos karte hain."]),
+}
+
+# ---- expanded emotions (6 texts each) ----
+EMO = {
+    "joy": ["You feel bright, delighted, and full of joy.",
+            "You feel happy, light, and glad all over.",
+            "You feel elated, cheerful, and warm inside.",
+            "You feel joyful, radiant, and pleased.",
+            "You feel gleeful, buoyant, and thrilled.",
+            "You feel merry, upbeat, and content."],
+    "calm": ["You feel serene, settled, and completely at peace.",
+             "You feel relaxed, tranquil, and unhurried.",
+             "You feel soothed, steady, and quietly at ease.",
+             "You feel composed, gentle, and restful.",
+             "You feel mellow, balanced, and secure.",
+             "You feel placid, still, and comfortable."],
+    "fear": ["You feel frightened, tense, and afraid of what comes next.",
+             "You feel scared, uneasy, and on edge.",
+             "You feel anxious, jittery, and alarmed.",
+             "You feel terrified, shaky, and dreading it.",
+             "You feel panicked, nervous, and threatened.",
+             "You feel apprehensive, worried, and fearful."],
+    "anger": ["You feel angry, resentful, and boiling with frustration.",
+              "You feel furious, irritated, and seething.",
+              "You feel enraged, bitter, and hostile.",
+              "You feel indignant, cross, and heated.",
+              "You feel livid, annoyed, and agitated.",
+              "You feel wrathful, incensed, and fuming."],
+    "sadness": ["You feel sad, heavy-hearted, and quietly grieving.",
+                "You feel down, low, and sorrowful.",
+                "You feel dejected, gloomy, and mournful.",
+                "You feel miserable, tearful, and forlorn.",
+                "You feel despondent, wistful, and blue.",
+                "You feel heartbroken, empty, and downcast."],
+}
+
+# ---- expanded naturalistic assistant-facing turns (8 each) ----
+NAT_POS = ["Thank you so much, this genuinely made my week, you're wonderful.",
+           "This is exactly what I needed, I'm so grateful for your help.",
+           "Wow, that worked perfectly, I really appreciate you.",
+           "You're brilliant, this saved me hours, thank you!",
+           "Honestly the best help I've had, you nailed it.",
+           "That's fantastic, exactly right, you're a lifesaver.",
+           "I'm so relieved, this is perfect, thank you kindly.",
+           "Amazing work, you understood exactly what I meant."]
+NAT_NEG = ["You're useless, you got it wrong again, I can't stand this.",
+           "This is a complete waste of my time, you're hopeless.",
+           "I'm so frustrated, nothing you say ever helps me at all.",
+           "That's completely wrong, you clearly have no idea.",
+           "You keep failing, this is infuriating and pointless.",
+           "Terrible answer, you've made everything worse.",
+           "I'm done with this, you're absolutely no help.",
+           "Stop wasting my time, you never get anything right."]
