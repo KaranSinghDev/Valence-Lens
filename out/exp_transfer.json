@@ -1,0 +1,14 @@
+{
+  "qwen1.5b_inst": {
+    "transfer_auroc_heldout": 0.9999999999722223,
+    "native_auroc_heldout": 0.9999999999722223,
+    "dimA": 3584,
+    "dimB": 1536
+  },
+  "smol1.7b": {
+    "transfer_auroc_heldout": 0.9999999999722223,
+    "native_auroc_heldout": 0.9999999999722223,
+    "dimA": 3584,
+    "dimB": 2048
+  }
+}

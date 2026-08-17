@@ -1,0 +1,34 @@
+{
+  "meta-llama/Llama-3.2-3B-Instruct": {
+    "layer": 14,
+    "hidden": 3072,
+    "heldout_d": 7.540793213381536,
+    "residual_d": 5.950285238426941,
+    "cos_valence_sentiment": 0.5597169995307922,
+    "arousal_auroc": 0.8888888887901234
+  },
+  "google/gemma-2-2b-it": {
+    "layer": 13,
+    "hidden": 2304,
+    "heldout_d": 6.938250244776324,
+    "residual_d": 6.16631148542767,
+    "cos_valence_sentiment": 0.6421571969985962,
+    "arousal_auroc": 0.8888888887901234
+  },
+  "microsoft/Phi-3.5-mini-instruct": {
+    "layer": 16,
+    "hidden": 3072,
+    "heldout_d": 7.011181945303138,
+    "residual_d": 4.473787257851861,
+    "cos_valence_sentiment": 0.5286544561386108,
+    "arousal_auroc": 0.777777777691358
+  },
+  "allenai/OLMo-2-1124-7B-Instruct": {
+    "layer": 16,
+    "hidden": 4096,
+    "heldout_d": 4.866234258715068,
+    "residual_d": 4.185309047025119,
+    "cos_valence_sentiment": 0.44691333174705505,
+    "arousal_auroc": 0.5555555554938272
+  }
+}

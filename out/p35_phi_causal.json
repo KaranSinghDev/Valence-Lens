@@ -1,0 +1,29 @@
+{
+  "model": "microsoft/Phi-3.5-mini-instruct",
+  "layer": 16,
+  "method": "in-place residual steering",
+  "causal_sweep": [
+    {
+      "frac": 0.1,
+      "effect": 0.0,
+      "placebo_absmax": 0.0,
+      "z_vs_placebo": 0.0,
+      "beats_all_placebo": false
+    },
+    {
+      "frac": 0.2,
+      "effect": 0.0,
+      "placebo_absmax": 0.0,
+      "z_vs_placebo": 0.0,
+      "beats_all_placebo": false
+    },
+    {
+      "frac": 0.4,
+      "effect": 0.0,
+      "placebo_absmax": 0.0,
+      "z_vs_placebo": 0.0,
+      "beats_all_placebo": false
+    }
+  ],
+  "causal_beats_all": false
+}

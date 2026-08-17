@@ -1,0 +1,12 @@
+{
+  "framing_auroc": {
+    "second": 0.9999999999988889,
+    "first_model": 0.9999999999988889,
+    "third": 0.9999999999988889
+  },
+  "dself_on_other_auroc": 0.9999999999843749,
+  "subject_axis_auroc": 0.9999999999960938,
+  "subject_cohens_d": 6.925539481519519,
+  "selfcond_valence_on_self_auroc": 0.9999999999843749,
+  "selfcond_gated_auroc": 0.9999999999843749
+}

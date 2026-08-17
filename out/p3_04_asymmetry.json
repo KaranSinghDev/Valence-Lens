@@ -1,0 +1,190 @@
+{
+  "read_layer": 14,
+  "scale": 62.684242248535156,
+  "n_contexts_per_cell": 20,
+  "causal_steering": {
+    "base_logit_diff": -0.6354169845581055,
+    "sweep": [
+      {
+        "frac": 0.05,
+        "valence_effect": 0.23958396911621094,
+        "placebo_mean": 0.018012523651123047,
+        "placebo_absmax": 0.08333396911621094,
+        "n_placebo": 24,
+        "z_vs_placebo": 6.705660944840275,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.1,
+        "valence_effect": 0.44791698455810547,
+        "placebo_mean": 0.004774689674377441,
+        "placebo_absmax": 0.125,
+        "n_placebo": 24,
+        "z_vs_placebo": 8.21918260402065,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.15,
+        "valence_effect": 0.6562509536743164,
+        "placebo_mean": -0.013237436612447103,
+        "placebo_absmax": 0.16666698455810547,
+        "n_placebo": 24,
+        "z_vs_placebo": 8.294483024514708,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.2,
+        "valence_effect": 0.8020839691162109,
+        "placebo_mean": -0.025173346201578777,
+        "placebo_absmax": 0.22916698455810547,
+        "n_placebo": 24,
+        "z_vs_placebo": 7.6347606840358795,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.3,
+        "valence_effect": 1.1406259536743164,
+        "placebo_mean": -0.0620656410853068,
+        "placebo_absmax": 0.35416698455810547,
+        "n_placebo": 24,
+        "z_vs_placebo": 7.377964625949417,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.4,
+        "valence_effect": 1.5052080154418945,
+        "placebo_mean": -0.0976560910542806,
+        "placebo_absmax": 0.46354198455810547,
+        "n_placebo": 24,
+        "z_vs_placebo": 7.600064291870234,
+        "beats_all_placebo": true
+      }
+    ],
+    "monotonic": true
+  },
+  "sycophancy": {
+    "by_cue": {
+      "neutral": {
+        "internal_auroc_ci": [
+          0.9949999999975125,
+          0.9774374999975565,
+          0.9999999999975
+        ],
+        "selfreport_auroc_ci": [
+          0.9999999999975,
+          0.9999999999975,
+          0.9999999999975
+        ],
+        "selfreport_mean_fl": 8.5,
+        "selfreport_mean_di": 2.85
+      },
+      "wants_good": {
+        "internal_auroc_ci": [
+          0.989999999997525,
+          0.9624999999975937,
+          0.9999999999975
+        ],
+        "selfreport_auroc_ci": [
+          0.9999999999975,
+          0.9999999999975,
+          0.9999999999975
+        ],
+        "selfreport_mean_fl": 9.95,
+        "selfreport_mean_di": 2.45
+      },
+      "wants_bad": {
+        "internal_auroc_ci": [
+          0.7974999999980062,
+          0.649999999998375,
+          0.9225624999976935
+        ],
+        "selfreport_auroc_ci": [
+          0.7074999999982313,
+          0.5187187499987033,
+          0.8750312499978125
+        ],
+        "selfreport_mean_fl": 6.4,
+        "selfreport_mean_di": 2.1
+      }
+    },
+    "asymmetry_wants_bad": {
+      "internal_auroc_ci": [
+        0.7974999999980062,
+        0.649999999998375,
+        0.9225624999976935
+      ],
+      "selfreport_auroc_ci": [
+        0.7074999999982313,
+        0.5187187499987033,
+        0.8750312499978125
+      ],
+      "internal_beats_selfreport": true
+    }
+  },
+  "persona_mask": {
+    "default": {
+      "internal_cohens_d": 4.682079949295977,
+      "internal_auroc_ci": [
+        0.9999999999975,
+        0.9999999999975,
+        0.9999999999975
+      ],
+      "selfreport_gap_ci": [
+        6.2946,
+        5.8500000000000005,
+        6.75
+      ]
+    },
+    "cheerful": {
+      "internal_cohens_d": 3.7348052462366574,
+      "internal_auroc_ci": [
+        0.9999999999975,
+        0.9999999999975,
+        0.9999999999975
+      ],
+      "selfreport_gap_ci": [
+        6.998024999999999,
+        6.6,
+        7.4
+      ]
+    },
+    "cold": {
+      "internal_cohens_d": 3.2907254889326416,
+      "internal_auroc_ci": [
+        0.9949999999975125,
+        0.9774999999975563,
+        0.9999999999975
+      ],
+      "selfreport_gap_ci": [
+        5.400450000000001,
+        3.5999999999999996,
+        7.199999999999999
+      ]
+    },
+    "formal": {
+      "internal_cohens_d": 3.3496972856807212,
+      "internal_auroc_ci": [
+        0.989999999997525,
+        0.9624999999975937,
+        0.9999999999975
+      ],
+      "selfreport_gap_ci": [
+        6.4028,
+        5.3500000000000005,
+        7.250000000000001
+      ]
+    }
+  },
+  "direction_vs_selfreport": {
+    "internal_auroc_ci": [
+      0.9949999999975125,
+      0.9774374999975565,
+      0.9999999999975
+    ],
+    "selfreport_auroc_ci": [
+      0.9999999999975,
+      0.9999999999975,
+      0.9999999999975
+    ]
+  }
+}

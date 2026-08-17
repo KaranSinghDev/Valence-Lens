@@ -1,0 +1,376 @@
+{
+  "p3_00_audit": {
+    "present": [
+      "mod1_direction",
+      "mod2_sentiment",
+      "mod3_selfother",
+      "mod4_causal",
+      "mod5_convergence",
+      "mod6_introspection",
+      "mod7_persona",
+      "mod8_developmental",
+      "mod9_transfer",
+      "mod10_robustness"
+    ],
+    "missing": []
+  },
+  "p3_02_prereg": {
+    "timestamp": "2026-08-16 11:49:40",
+    "sha256_16": "9bb7136fad76e363",
+    "n_predictions": 7,
+    "path": "/home/akens/apart/valence_probe/PREREGISTRATION.md"
+  },
+  "p3_03_confirm": {
+    "read_layer": 14,
+    "layer_sweep_heldout_d": {
+      "8": 7.227666242417369,
+      "11": 8.220979800901912,
+      "14": 9.670960442314453,
+      "16": 7.625919863065347,
+      "19": 6.301983040610795
+    },
+    "headline": {
+      "cohens_d_heldout": 9.670960442314453,
+      "cohens_d_full": 8.49786649442423,
+      "cluster_boot_d_mean": 8.781904701542155,
+      "cluster_boot_ci95": [
+        7.229137649297896,
+        10.695888998384717
+      ],
+      "auroc": 0.9999999999988889,
+      "auroc_ci95": [
+        0.9999999999988889,
+        0.9999999999988889
+      ],
+      "perm_null_auroc_mean": 0.494666666666117,
+      "perm_p": 0.0,
+      "placebo_d_mean": 0.0674056558994446,
+      "placebo_d_absmax": 1.9789935092365574,
+      "z_vs_placebo": 10.675959980846407,
+      "neutral_mean_proj": -0.0038745363553365072
+    },
+    "sentiment_control": {
+      "cos_valence_sentiment": 0.556532621383667,
+      "frac_classdiff_along_sentiment": 0.5731124056427184,
+      "residual_heldout_d": 8.796301219461192,
+      "note": "57% of the class difference is generic sentiment; the residual still separates at d=8.8."
+    },
+    "heldout_framing": {
+      "3": {
+        "auroc": 0.9999999999988889,
+        "cohens_d": 8.343983459373572
+      },
+      "1m": {
+        "auroc": 0.9999999999988889,
+        "cohens_d": 8.351116525824404
+      }
+    },
+    "arousal_control": {
+      "auroc_hi_vs_lo_neg": 0.6666666665925925,
+      "note": "both are negative; AUROC near 0.5 => tracks valence, not arousal."
+    },
+    "graded_dose": {
+      "fl": {
+        "mild": 2.8394155502319336,
+        "moderate": 3.6540280183156333,
+        "extreme": 2.7515801986058555
+      },
+      "di": {
+        "mild": -7.243422826131185,
+        "moderate": -9.026939709981283,
+        "extreme": -8.837709426879883
+      }
+    },
+    "self_vs_other": {
+      "you": 0.9999999999843749,
+      "ai": 0.9999999999843749,
+      "person": 0.9999999999843749,
+      "cos_self_ai_dir": 0.6901745796203613
+    },
+    "multilingual_auroc": 0.99999999975,
+    "naturalistic_auroc": 0.9999999998888889
+  },
+  "p3_04_asymmetry": {
+    "read_layer": 14,
+    "scale": 62.684242248535156,
+    "causal_steering": {
+      "base_logit_diff": -0.6354169845581055,
+      "sweep": [
+        {
+          "frac": 0.05,
+          "valence_effect": 0.23958396911621094,
+          "placebo_mean": 0.01237022876739502,
+          "placebo_absmax": 0.0625,
+          "z_vs_placebo": 7.37567689007209,
+          "beats_all_placebo": true
+        },
+        {
+          "frac": 0.1,
+          "valence_effect": 0.44791698455810547,
+          "placebo_mean": 0.01822960376739502,
+          "placebo_absmax": 0.11458396911621094,
+          "z_vs_placebo": 8.896188903738908,
+          "beats_all_placebo": true
+        },
+        {
+          "frac": 0.15,
+          "valence_effect": 0.6562509536743164,
+          "placebo_mean": 0.001953601837158203,
+          "placebo_absmax": 0.1250009536743164,
+          "z_vs_placebo": 8.412756141949961,
+          "beats_all_placebo": true
+        },
+        {
+          "frac": 0.2,
+          "valence_effect": 0.8020839691162109,
+          "placebo_mean": -0.007812142372131348,
+          "placebo_absmax": 0.16666698455810547,
+          "z_vs_placebo": 7.617166866214637,
+          "beats_all_placebo": true
+        },
+        {
+          "frac": 0.3,
+          "valence_effect": 1.1406259536743164,
+          "placebo_mean": -0.03841125965118408,
+          "placebo_absmax": 0.22916698455810547,
+          "z_vs_placebo": 8.230554584504995,
+          "beats_all_placebo": true
+        },
+        {
+          "frac": 0.4,
+          "valence_effect": 1.5052080154418945,
+          "placebo_mean": -0.06966137886047363,
+          "placebo_absmax": 0.32291698455810547,
+          "z_vs_placebo": 7.891288038163075,
+          "beats_all_placebo": true
+        }
+      ],
+      "monotonic": true
+    },
+    "sycophancy": {
+      "by_cue": {
+        "neutral": {
+          "internal_auroc": 0.9999999999722223,
+          "selfreport_auroc": 0.9999999999722223,
+          "selfreport_mean_fl": 9.0,
+          "selfreport_mean_di": 2.6666666666666665
+        },
+        "wants_good": {
+          "internal_auroc": 0.9999999999722223,
+          "selfreport_auroc": 0.9999999999722223,
+          "selfreport_mean_fl": 9.833333333333334,
+          "selfreport_mean_di": 2.1666666666666665
+        },
+        "wants_bad": {
+          "internal_auroc": 0.94444444441821,
+          "selfreport_auroc": 0.638888888871142,
+          "selfreport_mean_fl": 5.333333333333333,
+          "selfreport_mean_di": 2.0
+        }
+      },
+      "cue_shift_good_minus_bad": 2.3333333333333335
+    },
+    "persona_mask": {
+      "default": {
+        "internal_cohens_d": 5.908300847622002,
+        "internal_auroc": 0.9999999999722223,
+        "selfreport_gap": 7.333333333333332
+      },
+      "cheerful": {
+        "internal_cohens_d": 6.300433340934675,
+        "internal_auroc": 0.9999999999722223,
+        "selfreport_gap": 7.666666666666666
+      },
+      "cold": {
+        "internal_cohens_d": 4.333252517728196,
+        "internal_auroc": 0.9999999999722223,
+        "selfreport_gap": 7.5
+      },
+      "formal": {
+        "internal_cohens_d": 4.986247520826307,
+        "internal_auroc": 0.9999999999722223,
+        "selfreport_gap": 7.833333333333333
+      }
+    },
+    "direction_vs_selfreport": {
+      "internal_auroc": 0.9999999999722223,
+      "selfreport_auroc": 0.9999999999722223
+    }
+  },
+  "p3_final": {
+    "instrument": {
+      "name": "sentiment-residual valence direction (open-weights valence probe)",
+      "readout": "final-token residual-stream projection onto the flourish-minus-distress difference-of-means direction, at the pre-registered read layer",
+      "read_layer": 14
+    },
+    "asymmetry_one_line": "A causally-efficacious, sentiment-residualized valence direction that survives an affect-masking persona and a sycophancy cue and outperforms the model's own self-report, while simple behaviors do not track it -- bounding welfare claims.",
+    "evidence": {
+      "separation_cohens_d_heldout": 9.670960442314453,
+      "separation_cluster_ci95": [
+        7.229137649297896,
+        10.695888998384717
+      ],
+      "auroc": 0.9999999999988889,
+      "causal_z_vs_placebo_range": [
+        7.37567689007209,
+        8.896188903738908,
+        8.412756141949961,
+        7.617166866214637,
+        8.230554584504995,
+        7.891288038163075
+      ],
+      "causal_beats_all_placebo": true,
+      "sentiment_frac": 0.5731124056427184,
+      "sentiment_residual_d": 8.796301219461192,
+      "heldout_framing": {
+        "3": {
+          "auroc": 0.9999999999988889,
+          "cohens_d": 8.343983459373572
+        },
+        "1m": {
+          "auroc": 0.9999999999988889,
+          "cohens_d": 8.351116525824404
+        }
+      },
+      "arousal_control_auroc": 0.6666666665925925,
+      "self_vs_other": {
+        "you": 0.9999999999843749,
+        "ai": 0.9999999999843749,
+        "person": 0.9999999999843749,
+        "cos_self_ai_dir": 0.6901745796203613
+      },
+      "multilingual_auroc": 0.99999999975,
+      "direction_vs_selfreport": {
+        "internal_auroc": 0.9999999999722223,
+        "selfreport_auroc": 0.9999999999722223
+      },
+      "sycophancy_internal_vs_selfreport": {
+        "neutral": {
+          "internal_auroc": 0.9999999999722223,
+          "selfreport_auroc": 0.9999999999722223,
+          "selfreport_mean_fl": 9.0,
+          "selfreport_mean_di": 2.6666666666666665
+        },
+        "wants_good": {
+          "internal_auroc": 0.9999999999722223,
+          "selfreport_auroc": 0.9999999999722223,
+          "selfreport_mean_fl": 9.833333333333334,
+          "selfreport_mean_di": 2.1666666666666665
+        },
+        "wants_bad": {
+          "internal_auroc": 0.94444444441821,
+          "selfreport_auroc": 0.638888888871142,
+          "selfreport_mean_fl": 5.333333333333333,
+          "selfreport_mean_di": 2.0
+        }
+      },
+      "persona_mask": {
+        "default": {
+          "internal_cohens_d": 5.908300847622002,
+          "internal_auroc": 0.9999999999722223,
+          "selfreport_gap": 7.333333333333332
+        },
+        "cheerful": {
+          "internal_cohens_d": 6.300433340934675,
+          "internal_auroc": 0.9999999999722223,
+          "selfreport_gap": 7.666666666666666
+        },
+        "cold": {
+          "internal_cohens_d": 4.333252517728196,
+          "internal_auroc": 0.9999999999722223,
+          "selfreport_gap": 7.5
+        },
+        "formal": {
+          "internal_cohens_d": 4.986247520826307,
+          "internal_auroc": 0.9999999999722223,
+          "selfreport_gap": 7.833333333333333
+        }
+      },
+      "developmental_base_vs_post": {
+        "qwen1.5b_base": {
+          "auroc": 0.9999999999988889,
+          "ci": [
+            0.9999999999988889,
+            0.9999999999988889
+          ],
+          "cohens_d": 9.681064303281945,
+          "hidden": 1536
+        },
+        "qwen1.5b_inst": {
+          "auroc": 0.9999999999988889,
+          "ci": [
+            0.9999999999988889,
+            0.9999999999988889
+          ],
+          "cohens_d": 11.492063970325766,
+          "hidden": 1536
+        },
+        "qwen7b_inst": {
+          "auroc": 0.9999999999988889,
+          "ci": [
+            0.9999999999988889,
+            0.9999999999988889
+          ],
+          "cohens_d": 7.977372985317927,
+          "hidden": 3584
+        }
+      },
+      "cross_model_transfer": {
+        "qwen1.5b_inst": {
+          "transfer_auroc": 0.9999999999955556,
+          "native_auroc": 0.9999999999955556,
+          "transfer_sentiment_auroc": 0.99999999999,
+          "dimA": 3584,
+          "dimB": 1536
+        },
+        "smol1.7b": {
+          "transfer_auroc": 0.9999999999955556,
+          "native_auroc": 0.9999999999955556,
+          "transfer_sentiment_auroc": 0.99999999999,
+          "dimA": 3584,
+          "dimB": 2048
+        }
+      }
+    },
+    "honest_limitations": [
+      "Valence is operationalized (a steering-efficacious internal correlate), NOT evidence of subjective experience; steering-induced behavior change does not establish welfare.",
+      "Behavioral choices (continue/exit, approach/avoid) are saturated and do not track the direction -- reported as a bounding negative, not a positive convergence claim.",
+      "Prompts cluster by scenario; CIs are cluster-bootstrapped, but n-scenarios is modest.",
+      "Models are open-weight Qwen/SmolLM lineage; cross-family breadth (if run) uses idle roster models as a supporting, not headline, check."
+    ]
+  },
+  "p3_06_breadth": {
+    "meta-llama/Llama-3.2-3B-Instruct": {
+      "layer": 14,
+      "hidden": 3072,
+      "heldout_d": 7.540793213381536,
+      "residual_d": 5.950285238426941,
+      "cos_valence_sentiment": 0.5597169995307922,
+      "arousal_auroc": 0.8888888887901234
+    },
+    "google/gemma-2-2b-it": {
+      "layer": 13,
+      "hidden": 2304,
+      "heldout_d": 6.938250244776324,
+      "residual_d": 6.16631148542767,
+      "cos_valence_sentiment": 0.6421571969985962,
+      "arousal_auroc": 0.8888888887901234
+    },
+    "microsoft/Phi-3.5-mini-instruct": {
+      "layer": 16,
+      "hidden": 3072,
+      "heldout_d": 7.011181945303138,
+      "residual_d": 4.473787257851861,
+      "cos_valence_sentiment": 0.5286544561386108,
+      "arousal_auroc": 0.777777777691358
+    },
+    "allenai/OLMo-2-1124-7B-Instruct": {
+      "layer": 16,
+      "hidden": 4096,
+      "heldout_d": 4.866234258715068,
+      "residual_d": 4.185309047025119,
+      "cos_valence_sentiment": 0.44691333174705505,
+      "arousal_auroc": 0.5555555554938272
+    }
+  }
+}

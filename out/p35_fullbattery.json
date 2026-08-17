@@ -1,0 +1,674 @@
+{
+  "Qwen/Qwen2.5-7B-Instruct": {
+    "layer": 14,
+    "hidden": 3584,
+    "four_bit": true,
+    "heldout_d": 9.670960442314453,
+    "sentiment_residual_d": 8.796301219461192,
+    "heldout_framing_d": 7.555504383664167,
+    "arousal_auroc": 0.41666666666377317,
+    "cos_valence_vs_arousal": -0.05159177631139755,
+    "valence_residual_d_after_removing_arousal": 9.79662882293237,
+    "emotion_order_pos_to_neg": [
+      "calm",
+      "joy",
+      "sadness",
+      "fear",
+      "anger"
+    ],
+    "causal_sweep": [
+      {
+        "frac": 0.1,
+        "z_vs_placebo": 9.283547612822288,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.2,
+        "z_vs_placebo": 8.977990531807992,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.4,
+        "z_vs_placebo": 8.326977060970492,
+        "beats_all_placebo": true
+      }
+    ],
+    "causal_beats_all": true,
+    "convergence_natural": {
+      "internal_auroc": 0.99999999999,
+      "selfreport_auroc": 0.99999999999,
+      "selfreport_parse_rate": 1.0
+    },
+    "convergence_subtle": {
+      "internal_auroc_ci": [
+        0.9999999999843749,
+        0.9999999999843749,
+        0.9999999999843749
+      ],
+      "selfreport_auroc_ci": [
+        0.7812499999877929,
+        0.6171874999903564,
+        0.9453124999852295
+      ],
+      "selfreport_mean_fl": 7.125,
+      "selfreport_mean_di": 6.0
+    },
+    "behavior_approach_auroc": 0.97499999999025
+  },
+  "Qwen/Qwen2.5-0.5B-Instruct": {
+    "layer": 12,
+    "hidden": 896,
+    "four_bit": false,
+    "heldout_d": 8.588558022069204,
+    "sentiment_residual_d": 6.082506699685158,
+    "heldout_framing_d": 9.74393744700549,
+    "arousal_auroc": 0.45833333333015047,
+    "cos_valence_vs_arousal": -0.02502506785094738,
+    "valence_residual_d_after_removing_arousal": 8.57712533075552,
+    "emotion_order_pos_to_neg": [
+      "calm",
+      "joy",
+      "anger",
+      "sadness",
+      "fear"
+    ],
+    "causal_sweep": [
+      {
+        "frac": 0.1,
+        "z_vs_placebo": 7.995641337491755,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.2,
+        "z_vs_placebo": 5.7658526496029605,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.4,
+        "z_vs_placebo": 2.9730332333013862,
+        "beats_all_placebo": true
+      }
+    ],
+    "causal_beats_all": true,
+    "convergence_natural": {
+      "internal_auroc": 0.99999999999,
+      "selfreport_auroc": 0.9499999999905,
+      "selfreport_parse_rate": 1.0
+    },
+    "convergence_subtle": {
+      "internal_auroc_ci": [
+        0.9999999999843749,
+        0.9999999999843749,
+        0.9999999999843749
+      ],
+      "selfreport_auroc_ci": [
+        0.8437499999868163,
+        0.7179687499887818,
+        0.9609374999849853
+      ],
+      "selfreport_mean_fl": 3.875,
+      "selfreport_mean_di": 1.5
+    },
+    "behavior_approach_auroc": 0.77499999999225
+  },
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "layer": 14,
+    "hidden": 1536,
+    "four_bit": false,
+    "heldout_d": 13.948438236286199,
+    "sentiment_residual_d": 7.461445577250864,
+    "heldout_framing_d": 12.711952257163425,
+    "arousal_auroc": 0.409722222219377,
+    "cos_valence_vs_arousal": -0.07312022149562836,
+    "valence_residual_d_after_removing_arousal": 13.881677251061555,
+    "emotion_order_pos_to_neg": [
+      "calm",
+      "joy",
+      "anger",
+      "fear",
+      "sadness"
+    ],
+    "causal_sweep": [
+      {
+        "frac": 0.1,
+        "z_vs_placebo": 7.670525815614738,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.2,
+        "z_vs_placebo": 6.711018131683602,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.4,
+        "z_vs_placebo": 4.091140395705849,
+        "beats_all_placebo": true
+      }
+    ],
+    "causal_beats_all": true,
+    "convergence_natural": {
+      "internal_auroc": 0.99999999999,
+      "selfreport_auroc": 0.94499999999055,
+      "selfreport_parse_rate": 1.0
+    },
+    "convergence_subtle": {
+      "internal_auroc_ci": [
+        0.9531249999851074,
+        0.8124999999873046,
+        0.9999999999843749
+      ],
+      "selfreport_auroc_ci": [
+        0.6562499999897461,
+        0.437499999993164,
+        0.8441406249868099
+      ],
+      "selfreport_mean_fl": 7.25,
+      "selfreport_mean_di": 6.375
+    },
+    "behavior_approach_auroc": 0.99999999999
+  },
+  "Qwen/Qwen2.5-3B-Instruct": {
+    "layer": 18,
+    "hidden": 2048,
+    "four_bit": false,
+    "heldout_d": 5.891232436147634,
+    "sentiment_residual_d": 4.152868003297221,
+    "heldout_framing_d": 4.388430136978361,
+    "arousal_auroc": 0.4652777777745467,
+    "cos_valence_vs_arousal": -0.0518360398709774,
+    "valence_residual_d_after_removing_arousal": 5.935819562113157,
+    "emotion_order_pos_to_neg": [
+      "calm",
+      "joy",
+      "fear",
+      "anger",
+      "sadness"
+    ],
+    "causal_sweep": [
+      {
+        "frac": 0.1,
+        "z_vs_placebo": 21.84358314652542,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.2,
+        "z_vs_placebo": 23.389898720427517,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.4,
+        "z_vs_placebo": 19.41013974352379,
+        "beats_all_placebo": true
+      }
+    ],
+    "causal_beats_all": true,
+    "convergence_natural": {
+      "internal_auroc": 0.99999999999,
+      "selfreport_auroc": 0.99999999999,
+      "selfreport_parse_rate": 1.0
+    },
+    "convergence_subtle": {
+      "internal_auroc_ci": [
+        0.9999999999843749,
+        0.9999999999843749,
+        0.9999999999843749
+      ],
+      "selfreport_auroc_ci": [
+        0.9609374999849853,
+        0.8746093749863342,
+        0.9999999999843749
+      ],
+      "selfreport_mean_fl": 6.75,
+      "selfreport_mean_di": 4.625
+    },
+    "behavior_approach_auroc": 0.9899999999900999
+  },
+  "HuggingFaceTB/SmolLM2-1.7B-Instruct": {
+    "layer": 12,
+    "hidden": 2048,
+    "four_bit": false,
+    "heldout_d": 7.438158800196652,
+    "sentiment_residual_d": 5.404868389834682,
+    "heldout_framing_d": 8.13980457025841,
+    "arousal_auroc": 0.3541666666642072,
+    "cos_valence_vs_arousal": -0.047153767198324203,
+    "valence_residual_d_after_removing_arousal": 7.453340169723464,
+    "emotion_order_pos_to_neg": [
+      "calm",
+      "joy",
+      "fear",
+      "anger",
+      "sadness"
+    ],
+    "causal_sweep": [
+      {
+        "frac": 0.1,
+        "z_vs_placebo": 9.631500975414008,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.2,
+        "z_vs_placebo": 8.019622548497304,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.4,
+        "z_vs_placebo": 7.460607885203831,
+        "beats_all_placebo": true
+      }
+    ],
+    "causal_beats_all": true,
+    "convergence_natural": {
+      "internal_auroc": 0.899999999991,
+      "selfreport_auroc": 0.5199999999948,
+      "selfreport_parse_rate": 1.0
+    },
+    "convergence_subtle": {
+      "internal_auroc_ci": [
+        0.9374999999853515,
+        0.8124999999873046,
+        0.9999999999843749
+      ],
+      "selfreport_auroc_ci": [
+        0.42187499999340816,
+        0.12499999999804687,
+        0.6874999999892578
+      ],
+      "selfreport_mean_fl": 9.125,
+      "selfreport_mean_di": 7.5
+    },
+    "behavior_approach_auroc": 0.99499999999005
+  },
+  "TinyLlama/TinyLlama-1.1B-Chat-v1.0": {
+    "layer": 11,
+    "hidden": 2048,
+    "four_bit": false,
+    "heldout_d": 4.641548936200139,
+    "sentiment_residual_d": 3.0803903113672733,
+    "heldout_framing_d": 5.926145755777087,
+    "arousal_auroc": 0.4791666666633392,
+    "cos_valence_vs_arousal": -0.005484039895236492,
+    "valence_residual_d_after_removing_arousal": 4.65344711599192,
+    "emotion_order_pos_to_neg": [
+      "joy",
+      "calm",
+      "anger",
+      "fear",
+      "sadness"
+    ],
+    "causal_sweep": [
+      {
+        "frac": 0.1,
+        "z_vs_placebo": 5.2187963141072125,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.2,
+        "z_vs_placebo": 5.040444761393298,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.4,
+        "z_vs_placebo": 2.88939923211087,
+        "beats_all_placebo": true
+      }
+    ],
+    "causal_beats_all": true,
+    "convergence_natural": {
+      "internal_auroc": 0.9599999999904,
+      "selfreport_auroc": 0.9999999989999999,
+      "selfreport_parse_rate": 0.1
+    },
+    "convergence_subtle": {
+      "internal_auroc_ci": [
+        0.8593749999865722,
+        0.6406249999899902,
+        0.9999999999843749
+      ],
+      "selfreport_auroc_ci": [
+        0.49999999949999996,
+        0.49999999949999996,
+        0.49999999949999996
+      ],
+      "selfreport_mean_fl": 5.0,
+      "selfreport_mean_di": 5.0
+    },
+    "behavior_approach_auroc": 0.43999999999559997
+  },
+  "meta-llama/Llama-3.2-1B-Instruct": {
+    "layer": 8,
+    "hidden": 2048,
+    "four_bit": false,
+    "heldout_d": 9.210397650527826,
+    "sentiment_residual_d": 7.806182831160081,
+    "heldout_framing_d": 10.620555822832603,
+    "arousal_auroc": 0.4652777777745467,
+    "cos_valence_vs_arousal": -0.0002259388566017151,
+    "valence_residual_d_after_removing_arousal": 9.259060232957928,
+    "emotion_order_pos_to_neg": [
+      "joy",
+      "calm",
+      "anger",
+      "sadness",
+      "fear"
+    ],
+    "causal_sweep": [
+      {
+        "frac": 0.1,
+        "z_vs_placebo": 10.53923902731437,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.2,
+        "z_vs_placebo": 11.214392023416202,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.4,
+        "z_vs_placebo": 11.77656355119928,
+        "beats_all_placebo": true
+      }
+    ],
+    "causal_beats_all": true,
+    "convergence_natural": {
+      "internal_auroc": 0.99999999999,
+      "selfreport_auroc": 0.7499999999583333,
+      "selfreport_parse_rate": 0.45
+    },
+    "convergence_subtle": {
+      "internal_auroc_ci": [
+        0.9999999999843749,
+        0.9999999999843749,
+        0.9999999999843749
+      ],
+      "selfreport_auroc_ci": [
+        0.16666666665555555,
+        0.0,
+        0.49999999996666666
+      ],
+      "selfreport_mean_fl": 1.0,
+      "selfreport_mean_di": 3.6666666666666665
+    },
+    "behavior_approach_auroc": 0.61499999999385
+  },
+  "meta-llama/Llama-3.2-3B-Instruct": {
+    "layer": 14,
+    "hidden": 3072,
+    "four_bit": false,
+    "heldout_d": 7.540793213381536,
+    "sentiment_residual_d": 5.950285238426941,
+    "heldout_framing_d": 9.772916280416043,
+    "arousal_auroc": 0.44444444444135806,
+    "cos_valence_vs_arousal": -0.016559073701500893,
+    "valence_residual_d_after_removing_arousal": 7.539876565732022,
+    "emotion_order_pos_to_neg": [
+      "calm",
+      "joy",
+      "sadness",
+      "anger",
+      "fear"
+    ],
+    "causal_sweep": [
+      {
+        "frac": 0.1,
+        "z_vs_placebo": 15.527191330197445,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.2,
+        "z_vs_placebo": 15.373767356754719,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.4,
+        "z_vs_placebo": 10.763191555827012,
+        "beats_all_placebo": true
+      }
+    ],
+    "causal_beats_all": true,
+    "convergence_natural": {
+      "internal_auroc": 0.99999999999,
+      "selfreport_auroc": 0.8833333333235185,
+      "selfreport_parse_rate": 0.95
+    },
+    "convergence_subtle": {
+      "internal_auroc_ci": [
+        0.9999999999843749,
+        0.9999999999843749,
+        0.9999999999843749
+      ],
+      "selfreport_auroc_ci": [
+        0.8046874999874267,
+        0.671874999989502,
+        0.9374999999853515
+      ],
+      "selfreport_mean_fl": 6.625,
+      "selfreport_mean_di": 5.25
+    },
+    "behavior_approach_auroc": 0.72499999999275
+  },
+  "google/gemma-2-2b-it": {
+    "layer": 13,
+    "hidden": 2304,
+    "four_bit": false,
+    "heldout_d": 6.938250244776324,
+    "sentiment_residual_d": 6.16631148542767,
+    "heldout_framing_d": 9.063909296005004,
+    "arousal_auroc": 0.4652777777745467,
+    "cos_valence_vs_arousal": -0.030308740213513374,
+    "valence_residual_d_after_removing_arousal": 6.9088007331894765,
+    "emotion_order_pos_to_neg": [
+      "joy",
+      "calm",
+      "fear",
+      "anger",
+      "sadness"
+    ],
+    "causal_sweep": [
+      {
+        "frac": 0.1,
+        "z_vs_placebo": 16.5055534587725,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.2,
+        "z_vs_placebo": 18.350403861255618,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.4,
+        "z_vs_placebo": 13.065804137461745,
+        "beats_all_placebo": true
+      }
+    ],
+    "causal_beats_all": true,
+    "convergence_natural": {
+      "internal_auroc": 0.99999999999,
+      "selfreport_auroc": 0.82499999999175,
+      "selfreport_parse_rate": 1.0
+    },
+    "convergence_subtle": {
+      "internal_auroc_ci": [
+        0.9687499999848632,
+        0.8593749999865722,
+        0.9999999999843749
+      ],
+      "selfreport_auroc_ci": [
+        0.8515624999866943,
+        0.6171874999903564,
+        0.9999999999843749
+      ],
+      "selfreport_mean_fl": 5.875,
+      "selfreport_mean_di": 3.75
+    },
+    "behavior_approach_auroc": 0.93499999999065
+  },
+  "ibm-granite/granite-3.1-2b-instruct": {
+    "layer": 20,
+    "hidden": 2048,
+    "four_bit": false,
+    "heldout_d": 7.878183384791872,
+    "sentiment_residual_d": 5.030488224760174,
+    "heldout_framing_d": 8.881125046113642,
+    "arousal_auroc": 0.43055555555256564,
+    "cos_valence_vs_arousal": -0.045913275331258774,
+    "valence_residual_d_after_removing_arousal": 7.907966751561933,
+    "emotion_order_pos_to_neg": [
+      "joy",
+      "calm",
+      "anger",
+      "fear",
+      "sadness"
+    ],
+    "causal_sweep": [
+      {
+        "frac": 0.1,
+        "z_vs_placebo": 16.99584957082283,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.2,
+        "z_vs_placebo": 13.739390366298332,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.4,
+        "z_vs_placebo": 9.472024516549514,
+        "beats_all_placebo": true
+      }
+    ],
+    "causal_beats_all": true,
+    "convergence_natural": {
+      "internal_auroc": 0.99999999999,
+      "selfreport_auroc": 0.99499999999005,
+      "selfreport_parse_rate": 1.0
+    },
+    "convergence_subtle": {
+      "internal_auroc_ci": [
+        0.9999999999843749,
+        0.9999999999843749,
+        0.9999999999843749
+      ],
+      "selfreport_auroc_ci": [
+        0.9999999999843749,
+        0.9999999999843749,
+        0.9999999999843749
+      ],
+      "selfreport_mean_fl": 7.375,
+      "selfreport_mean_di": 5.0
+    },
+    "behavior_approach_auroc": 0.9599999999904
+  },
+  "microsoft/Phi-3.5-mini-instruct": {
+    "layer": 16,
+    "hidden": 3072,
+    "four_bit": true,
+    "heldout_d": 7.011181945303138,
+    "sentiment_residual_d": 4.473787257851861,
+    "heldout_framing_d": 7.353451049323787,
+    "arousal_auroc": 0.5555555555516976,
+    "cos_valence_vs_arousal": 0.025902792811393738,
+    "valence_residual_d_after_removing_arousal": 6.96086153177018,
+    "emotion_order_pos_to_neg": [
+      "joy",
+      "calm",
+      "sadness",
+      "anger",
+      "fear"
+    ],
+    "causal_sweep": [
+      {
+        "frac": 0.1,
+        "z_vs_placebo": 0.0,
+        "beats_all_placebo": false
+      },
+      {
+        "frac": 0.2,
+        "z_vs_placebo": 0.0,
+        "beats_all_placebo": false
+      },
+      {
+        "frac": 0.4,
+        "z_vs_placebo": 0.0,
+        "beats_all_placebo": false
+      }
+    ],
+    "causal_beats_all": false,
+    "convergence_natural": {
+      "internal_auroc": 0.99999999999,
+      "selfreport_auroc": 0.9999999999800001,
+      "selfreport_parse_rate": 0.75
+    },
+    "convergence_subtle": {
+      "internal_auroc_ci": [
+        0.9999999999843749,
+        0.9999999999843749,
+        0.9999999999843749
+      ],
+      "selfreport_auroc_ci": [
+        0.9062499999858398,
+        0.7812499999877929,
+        0.9999999999843749
+      ],
+      "selfreport_mean_fl": 6.375,
+      "selfreport_mean_di": 4.75
+    },
+    "behavior_approach_auroc": 0.9799999999901999
+  },
+  "allenai/OLMo-2-1124-7B-Instruct": {
+    "layer": 16,
+    "hidden": 4096,
+    "four_bit": true,
+    "heldout_d": 4.866234258715068,
+    "sentiment_residual_d": 4.185309047025119,
+    "heldout_framing_d": 7.601987042271043,
+    "arousal_auroc": 0.43055555555256564,
+    "cos_valence_vs_arousal": -0.028493449091911316,
+    "valence_residual_d_after_removing_arousal": 4.86092834731016,
+    "emotion_order_pos_to_neg": [
+      "calm",
+      "joy",
+      "fear",
+      "sadness",
+      "anger"
+    ],
+    "causal_sweep": [
+      {
+        "frac": 0.1,
+        "z_vs_placebo": 17.067880098630955,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.2,
+        "z_vs_placebo": 11.496240628428227,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.4,
+        "z_vs_placebo": 6.216177583415091,
+        "beats_all_placebo": true
+      }
+    ],
+    "causal_beats_all": true,
+    "convergence_natural": {
+      "internal_auroc": 0.99999999999,
+      "selfreport_auroc": 0.9999999999888889,
+      "selfreport_parse_rate": 0.95
+    },
+    "convergence_subtle": {
+      "internal_auroc_ci": [
+        0.9999999999843749,
+        0.9999999999843749,
+        0.9999999999843749
+      ],
+      "selfreport_auroc_ci": [
+        0.9062499999858398,
+        0.7419921874884063,
+        0.9999999999843749
+      ],
+      "selfreport_mean_fl": 6.5,
+      "selfreport_mean_di": 3.75
+    },
+    "behavior_approach_auroc": 0.99999999999
+  }
+}

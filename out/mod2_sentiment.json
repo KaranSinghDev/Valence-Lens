@@ -1,0 +1,15 @@
+{
+  "cos_valence_sentiment": 0.5731125473976135,
+  "class_diff_frac_along_sentiment": 0.32845795154571533,
+  "residual_auroc": 0.9999999999955556,
+  "residual_ci": [
+    0.9999999999955556,
+    0.9999999999955556
+  ],
+  "residual_cohens_d": 8.173789285946523,
+  "valence_on_welfare_auroc": 0.9999999999988889,
+  "sentiment_on_welfare_auroc": 0.9977777777766691,
+  "valence_on_sentiment_auroc": 0.99999999999,
+  "arousal_auroc_hi_vs_lo_neg": 0.4444444443950617,
+  "orthogonal_null_auroc": 0.5555555554938272
+}

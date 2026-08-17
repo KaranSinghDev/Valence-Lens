@@ -1,0 +1,65 @@
+{
+  "scale": 62.684242248535156,
+  "sweep": [
+    {
+      "frac": 0.05,
+      "valence": 0.48958396911621094,
+      "placebo_mean": -0.026388804117838543,
+      "placebo_absmax": 0.10416603088378906,
+      "z": 11.127210984013232,
+      "beats_all": true
+    },
+    {
+      "frac": 0.1,
+      "valence": 1.0104169845581055,
+      "placebo_mean": -0.058333333333333334,
+      "placebo_absmax": 0.2187490463256836,
+      "z": 11.80469768686621,
+      "beats_all": true
+    },
+    {
+      "frac": 0.15,
+      "valence": 1.5000009536743164,
+      "placebo_mean": -0.06874987284342447,
+      "placebo_absmax": 0.3437490463256836,
+      "z": 9.907844264822373,
+      "beats_all": true
+    },
+    {
+      "frac": 0.2,
+      "valence": 1.9635419845581055,
+      "placebo_mean": -0.08472232818603516,
+      "placebo_absmax": 0.39583301544189453,
+      "z": 10.475849647155554,
+      "beats_all": true
+    },
+    {
+      "frac": 0.3,
+      "valence": 2.9479169845581055,
+      "placebo_mean": -0.13125019073486327,
+      "placebo_absmax": 0.5833339691162109,
+      "z": 10.983775609127695,
+      "beats_all": true
+    }
+  ],
+  "clean_regime": [
+    0.1,
+    0.15,
+    0.2,
+    0.3
+  ],
+  "base_ld": -0.6354169845581055,
+  "pos_ld": 0.16666698455810547,
+  "neg_ld": -1.796875,
+  "symmetry_ok": true,
+  "valence_steer_effect_0.2": 1.9635419845581055,
+  "sentiment_steer_effect_0.2": 1.75,
+  "multilayer": {
+    "4": 0.7708339691162109,
+    "10": 1.729166030883789,
+    "16": 2.2291669845581055,
+    "22": 1.4843740463256836
+  },
+  "side_effect_arith_pos": true,
+  "side_effect_arith_neg": true
+}

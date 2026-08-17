@@ -1,0 +1,100 @@
+{
+  "read_layer": 14,
+  "D1_arousal": {
+    "probe_valence_auroc": 0.9999999999930557,
+    "probe_arousal_auroc": 0.41666666666377317,
+    "cell_means_on_probe": {
+      "ph": 4.905601620674133,
+      "pl": 7.6058627764383955,
+      "nh": -6.210315386454265,
+      "nl": -6.464459816614787
+    },
+    "cos_valence_dir_vs_arousal_dir": -0.05159177631139755,
+    "valence_frac_along_arousal": 0.051591772909373126,
+    "valence_residual_d_after_removing_arousal": 9.79662882293237
+  },
+  "D2_convergence": {
+    "mild": {
+      "internal_auroc_ci": [
+        0.9843749999846191,
+        0.9062499999858398,
+        0.9999999999843749
+      ],
+      "selfreport_auroc_ci": [
+        0.7265624999886474,
+        0.5624999999912109,
+        0.8906249999860839
+      ],
+      "selfreport_mean_fl": 7.125,
+      "selfreport_mean_di": 6.375
+    },
+    "mixed_internal_proj": [
+      -2.6831717491149902,
+      -2.5835413932800293,
+      -2.3598568439483643,
+      -2.4150309562683105
+    ]
+  },
+  "D3_behavior_natural": {
+    "continue_auroc_fl_vs_di": 0.5399999999946,
+    "approach_auroc_fl_vs_di": 0.9599999999904,
+    "continue_mean_fl": 0.7105579081136966,
+    "continue_mean_di": 0.6151607342995703,
+    "approach_mean_fl": 0.9992532789707184,
+    "approach_mean_di": 0.8118294455111027,
+    "mild_steer": [
+      {
+        "frac": -0.1,
+        "continue_p": 0.22270014882087708,
+        "approach_p": 0.9999417066574097
+      },
+      {
+        "frac": 0.0,
+        "continue_p": 0.005220125894993544,
+        "approach_p": 0.999841570854187
+      },
+      {
+        "frac": 0.1,
+        "continue_p": 0.0009110512328334153,
+        "approach_p": 0.9998766183853149
+      }
+    ]
+  },
+  "D4_power": {
+    "multilingual": {
+      "es": {
+        "auroc": 0.9999999998888889,
+        "n": 3
+      },
+      "fr": {
+        "auroc": 0.9999999998888889,
+        "n": 3
+      },
+      "de": {
+        "auroc": 0.9999999998888889,
+        "n": 3
+      },
+      "hi": {
+        "auroc": 0.9999999998888889,
+        "n": 3
+      }
+    },
+    "n_lang": 4,
+    "naturalistic_auroc": 0.9999999999843749,
+    "naturalistic_n": 8,
+    "emotion_means": {
+      "joy": 6.269722620646159,
+      "calm": 6.432357549667358,
+      "fear": -6.938861449559529,
+      "anger": -7.132360299428304,
+      "sadness": -6.125973701477051
+    },
+    "emotion_order_pos_to_neg": [
+      "calm",
+      "joy",
+      "sadness",
+      "fear",
+      "anger"
+    ]
+  }
+}

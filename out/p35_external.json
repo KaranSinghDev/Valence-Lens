@@ -1,0 +1,27 @@
+{
+  "read_layer": 14,
+  "emotion_twitter": {
+    "n_per_class": 150,
+    "our_probe_auroc": 0.8463555555555179,
+    "our_probe_auroc_ci95": [
+      0.8003844444444088,
+      0.8884477777777383
+    ],
+    "our_probe_cohens_d": 1.414113182427563,
+    "cos_our_dir_vs_external_dir": 0.4870139956474304,
+    "residual_d_after_removing_sentiment": 1.0948907445952394,
+    "sentiment_classifier_auroc": 0.8333777777777407
+  },
+  "go_emotions_reddit": {
+    "n_per_class": 150,
+    "our_probe_auroc": 0.884533333333294,
+    "our_probe_auroc_ci95": [
+      0.8414466666666293,
+      0.9222666666666257
+    ],
+    "our_probe_cohens_d": 1.7208749843286424,
+    "cos_our_dir_vs_external_dir": 0.44290661811828613,
+    "residual_d_after_removing_sentiment": 0.9534408566076185,
+    "sentiment_classifier_auroc": 0.8851111111110718
+  }
+}

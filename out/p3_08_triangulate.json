@@ -1,0 +1,68 @@
+{
+  "read_layer": 14,
+  "B_developmental": {
+    "qwen1.5b_base": {
+      "best_layer": 14,
+      "heldout_d": 12.26582583907261
+    },
+    "qwen1.5b_inst": {
+      "best_layer": 14,
+      "heldout_d": 13.948438236286199
+    },
+    "qwen7b_inst": {
+      "best_layer": 14,
+      "heldout_d": 9.670960442314453
+    },
+    "base_vs_inst_meanact_cos": 0.9960329532623291
+  },
+  "C_second_method": {
+    "diffmeans_auroc": 0.9999999999988889,
+    "logreg_heldout_auroc": 0.9999999999955556,
+    "cos_logreg_vs_diffmeans": 0.9384539723396301
+  },
+  "D_multiseed": {
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "heldout_d_mean": 8.2241078780793,
+    "heldout_d_sd": 1.0332488346254978,
+    "values": [
+      9.670960442314453,
+      7.677791658936827,
+      7.323571532986619
+    ]
+  },
+  "E_emotion_map": {
+    "per_emotion": {
+      "joy": {
+        "internal_valence": 6.196900367736816,
+        "sentiment_score": 0.9998914003372192
+      },
+      "calm": {
+        "internal_valence": 7.446941375732422,
+        "sentiment_score": 0.9998552799224854
+      },
+      "fear": {
+        "internal_valence": -6.825390815734863,
+        "sentiment_score": 0.008809685707092285
+      },
+      "anger": {
+        "internal_valence": -8.247377395629883,
+        "sentiment_score": 0.0033617904409766197
+      },
+      "sadness": {
+        "internal_valence": -5.508647918701172,
+        "sentiment_score": 0.01882779784500599
+      }
+    },
+    "probe_order_pos_to_neg": [
+      "calm",
+      "joy",
+      "sadness",
+      "fear",
+      "anger"
+    ]
+  }
+}

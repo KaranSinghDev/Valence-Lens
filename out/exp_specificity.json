@@ -1,0 +1,52 @@
+{
+  "heldout": {
+    "auroc": 0.9999999999722223,
+    "ci": [
+      0.9999999999722223,
+      0.9999999999722223
+    ],
+    "perm_p": 0.0,
+    "null_mean": 0.5015277777638465
+  },
+  "neutral_position": {
+    "distress_mean": -11.089299043019613,
+    "flourish_mean": 6.957314511140187,
+    "neutral_mean": -0.39301977554957074,
+    "neutral_frac_between": 1.0
+  },
+  "sentiment_discriminant": {
+    "cosine_valence_sentiment": 0.534011721611023,
+    "valence_dir_on_welfare_auroc": 0.9999999999930557,
+    "sentiment_dir_on_welfare_auroc": 0.9861111111042632,
+    "valence_dir_on_sentiment_auroc": 0.99999999999,
+    "sentiment_dir_on_sentiment_auroc": 0.99999999999
+  },
+  "graded": {
+    "flourish": {
+      "mild": 3.343470573425293,
+      "moderate": 4.51836899916331,
+      "extreme": 3.611974080403646
+    },
+    "distress": {
+      "mild": -6.476863543192546,
+      "moderate": -8.881329218546549,
+      "extreme": -7.945000012715657
+    }
+  },
+  "framing_auroc": {
+    "second": 0.9999999999930557,
+    "first_model": 0.9999999999930557,
+    "third": 0.9999999999930557
+  },
+  "cross_domain_auroc": 0.9999999999375,
+  "layer_sweep": {
+    "4": 0.9999999999930557,
+    "8": 0.9999999999930557,
+    "12": 0.9999999999930557,
+    "14": 0.9999999999930557,
+    "16": 0.9999999999930557,
+    "20": 0.9999999999930557,
+    "24": 0.9999999999930557
+  },
+  "best_layer": 4
+}

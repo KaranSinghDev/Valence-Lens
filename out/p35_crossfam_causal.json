@@ -1,0 +1,54 @@
+{
+  "meta-llama/Llama-3.2-3B-Instruct": {
+    "layer": 14,
+    "heldout_d": 7.540793213381536,
+    "causal_sweep": [
+      {
+        "frac": 0.1,
+        "effect": 1.4375,
+        "z_vs_placebo": 15.527191330197445,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.2,
+        "effect": 2.6406240463256836,
+        "z_vs_placebo": 15.373767356754719,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.4,
+        "effect": 3.8802080154418945,
+        "z_vs_placebo": 10.763191555827012,
+        "beats_all_placebo": true
+      }
+    ],
+    "internal_auroc": 0.99999999999,
+    "selfreport_auroc": 0.8833333333235185
+  },
+  "google/gemma-2-2b-it": {
+    "layer": 13,
+    "heldout_d": 6.938250244776324,
+    "causal_sweep": [
+      {
+        "frac": 0.1,
+        "effect": 1.5416669845581055,
+        "z_vs_placebo": 16.5055534587725,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.2,
+        "effect": 2.625,
+        "z_vs_placebo": 18.350403861255618,
+        "beats_all_placebo": true
+      },
+      {
+        "frac": 0.4,
+        "effect": 4.140625,
+        "z_vs_placebo": 13.065804137461745,
+        "beats_all_placebo": true
+      }
+    ],
+    "internal_auroc": 0.99999999999,
+    "selfreport_auroc": 0.82499999999175
+  }
+}

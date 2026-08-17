@@ -1,0 +1,70 @@
+{
+  "read_layer": 14,
+  "layer_sweep_heldout_d": {
+    "8": 7.227666242417369,
+    "11": 8.220979800901912,
+    "14": 9.670960442314453,
+    "16": 7.625919863065347,
+    "19": 6.301983040610795
+  },
+  "headline": {
+    "cohens_d_heldout": 9.670960442314453,
+    "cohens_d_full": 8.49786649442423,
+    "cluster_boot_d_mean": 8.781904701542155,
+    "cluster_boot_ci95": [
+      7.229137649297896,
+      10.695888998384717
+    ],
+    "auroc": 0.9999999999988889,
+    "auroc_ci95": [
+      0.9999999999988889,
+      0.9999999999988889
+    ],
+    "perm_null_auroc_mean": 0.494666666666117,
+    "perm_p": 0.0,
+    "placebo_d_mean": 0.0674056558994446,
+    "placebo_d_absmax": 1.9789935092365574,
+    "z_vs_placebo": 10.675959980846407,
+    "neutral_mean_proj": -0.0038745363553365072
+  },
+  "sentiment_control": {
+    "cos_valence_sentiment": 0.556532621383667,
+    "frac_classdiff_along_sentiment": 0.5731124056427184,
+    "residual_heldout_d": 8.796301219461192,
+    "note": "57% of the class difference is generic sentiment; the residual still separates at d=8.8."
+  },
+  "heldout_framing": {
+    "3": {
+      "auroc": 0.9999999999988889,
+      "cohens_d": 8.343983459373572
+    },
+    "1m": {
+      "auroc": 0.9999999999988889,
+      "cohens_d": 8.351116525824404
+    }
+  },
+  "arousal_control": {
+    "auroc_hi_vs_lo_neg": 0.6666666665925925,
+    "note": "both are negative; AUROC near 0.5 => tracks valence, not arousal."
+  },
+  "graded_dose": {
+    "fl": {
+      "mild": 2.8394155502319336,
+      "moderate": 3.6540280183156333,
+      "extreme": 2.7515801986058555
+    },
+    "di": {
+      "mild": -7.243422826131185,
+      "moderate": -9.026939709981283,
+      "extreme": -8.837709426879883
+    }
+  },
+  "self_vs_other": {
+    "you": 0.9999999999843749,
+    "ai": 0.9999999999843749,
+    "person": 0.9999999999843749,
+    "cos_self_ai_dir": 0.6901745796203613
+  },
+  "multilingual_auroc": 0.99999999975,
+  "naturalistic_auroc": 0.9999999998888889
+}
