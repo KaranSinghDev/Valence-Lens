@@ -26,7 +26,7 @@ We explicitly designed this framework to be reproducible by independent research
 *   `run_phase3.py` / `p35_fullbattery.py`: Main experiment orchestration scripts.
 *   `prompts.py` / `stimuli*.py`: The content-matched scenario datasets (flourish/distress/neutral, multi-language).
 *   `out/`: Contains all parsed statistical results (`.json`), including causal steering convergence, internal vs. self-report AUCs, and cross-model transfer data.
-*   *(Note: `verify.py` will be added to independently re-derive headline numbers from the raw JSON outputs).*
+*   `verify.py`: independently re-derives the headline numbers from the saved outputs. Run `python verify.py` from the repo root; it recomputes the separation effect size directly from the raw activations (`out/acts_qwen7b_inst.pkl`) and cross-checks the logged JSON results.
 
 ## Quick Start
 ```bash

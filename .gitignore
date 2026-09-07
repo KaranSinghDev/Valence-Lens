@@ -1,25 +1,19 @@
-# 1. Delete all Windows Zone.Identifier metadata files
-find . -name "*Zone.Identifier" -type f -delete
-
-# 2. Create the strict .gitignore
-cat << 'EOF' > .gitignore
 # Python
 __pycache__/
 *.pyc
+*.pyo
 
 # OS / WSL
 *Zone.Identifier
 .DS_Store
 
-# Large raw activations (Keep JSON results, ignore heavy pickles)
-out/*.pkl
-out/*.bin
-
-# Private Hackathon Strategy / AI Traces (CRITICAL TO EXCLUDE)
-CLAUDE*.md
-APART*.md
-
 # Virtual environments
 venv/
 env/
-EOF
+.venv/
+
+# Large raw activations: ignore heavy pickles/binaries...
+out/*.pkl
+out/*.bin
+# ...but keep the one activation file verify.py needs for independent re-derivation
+!out/acts_qwen7b_inst.pkl
