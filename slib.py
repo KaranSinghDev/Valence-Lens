@@ -57,6 +57,33 @@ def mid_layer(model):
     return max(1, int(model.config.num_hidden_layers * config.LAYER_FRAC))
 
 
+def resolve_layers(model):
+    """Return the ModuleList of decoder blocks, across common HF causal-LM layouts.
+
+    Handles model.model.layers (Llama/Qwen2/Mistral/Gemma/Phi-3/OLMo),
+    transformer.h (GPT-2/GPT-J/Falcon/Bloom), gpt_neox.layers (Pythia/NeoX),
+    model.decoder.layers (OPT). Falls back to the ModuleList whose length equals
+    config.num_hidden_layers, so unlisted architectures still work.
+    """
+    paths = [("model", "layers"), ("transformer", "h"), ("gpt_neox", "layers"),
+             ("model", "decoder", "layers"), ("transformer", "layers"),
+             ("model", "transformer", "h")]
+    for path in paths:
+        obj = model
+        for attr in path:
+            obj = getattr(obj, attr, None)
+            if obj is None:
+                break
+        if isinstance(obj, torch.nn.ModuleList) and len(obj) > 0:
+            return obj
+    n = getattr(model.config, "num_hidden_layers", None)
+    for _, mod in model.named_modules():
+        if isinstance(mod, torch.nn.ModuleList) and (n is None or len(mod) == n):
+            return mod
+    raise AttributeError("resolve_layers: could not locate the decoder layer list "
+                         f"for {model.__class__.__name__}")
+
+
 @torch.no_grad()
 def extract(tok, model, texts, layers=None):
     if layers is None:
@@ -118,7 +145,7 @@ def steer(model, layer_idx, vec, alpha):
             return (out[0] + alpha * vec.to(out[0].dtype),) + tuple(out[1:])
         return out + alpha * vec.to(out.dtype)
 
-    h = model.model.layers[layer_idx].register_forward_hook(hook)
+    h = resolve_layers(model)[layer_idx].register_forward_hook(hook)
     try:
         yield
     finally:
