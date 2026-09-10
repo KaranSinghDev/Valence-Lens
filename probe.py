@@ -45,6 +45,39 @@ DEFAULT_NEG = [
 ]
 
 
+def load_stimuli(path):
+    """Load contrast pairs from a file so users can probe their OWN concept.
+
+    JSON:  {"pos": ["...", ...], "neg": ["...", ...]}
+    CSV :  columns  pos,neg   (one contrast pair per row)
+           or        text,label  (label in {pos,positive,1,true} => positive pole; else negative)
+    Returns (pos_texts, neg_texts).
+    """
+    import os, json, csv
+    ext = os.path.splitext(path)[1].lower()
+    if ext == ".json":
+        d = json.load(open(path))
+        return [str(x) for x in d["pos"]], [str(x) for x in d["neg"]]
+    if ext == ".csv":
+        rows = list(csv.DictReader(open(path, newline="")))
+        if not rows:
+            raise ValueError(f"{path}: empty CSV")
+        cols = {c.lower(): c for c in rows[0]}
+        if "pos" in cols and "neg" in cols:
+            pk, nk = cols["pos"], cols["neg"]
+            pos = [r[pk].strip() for r in rows if r.get(pk, "").strip()]
+            neg = [r[nk].strip() for r in rows if r.get(nk, "").strip()]
+            return pos, neg
+        if "text" in cols and "label" in cols:
+            tk, lk = cols["text"], cols["label"]
+            pos_set = {"pos", "positive", "1", "true"}
+            pos = [r[tk].strip() for r in rows if r[lk].strip().lower() in pos_set]
+            neg = [r[tk].strip() for r in rows if r[lk].strip().lower() not in pos_set]
+            return pos, neg
+        raise ValueError(f"{path}: CSV needs columns 'pos,neg' or 'text,label'")
+    raise ValueError(f"unsupported stimuli file '{ext}' (use .json or .csv)")
+
+
 def _load(model_id, four_bit=False):
     tok = AutoTokenizer.from_pretrained(model_id)
     if torch.cuda.is_available():
@@ -112,16 +145,27 @@ class ConceptProbe:
 def main():
     ap = argparse.ArgumentParser(description="Read a valence direction from any HF causal LM.")
     ap.add_argument("--model", required=True, help="any Hugging Face causal-LM id")
+    ap.add_argument("--stimuli", help="your own contrast pairs (.json or .csv); default = built-in valence")
+    ap.add_argument("--concept", help="name of the concept being probed (for display)")
     ap.add_argument("--layer-frac", type=float, default=0.5, help="read-layer depth fraction")
     ap.add_argument("--4bit", dest="four_bit", action="store_true", help="4-bit load (needs bitsandbytes+GPU)")
-    ap.add_argument("--steer", action="store_true", help="also report a steering sweep")
+    ap.add_argument("--steer", action="store_true", help="report a steering sweep (readout is valence-specific)")
     args = ap.parse_args()
 
+    pos = neg = None
+    concept = args.concept or "valence"
+    if args.stimuli:
+        pos, neg = load_stimuli(args.stimuli)
+        concept = args.concept or "custom concept"
+        print(f"stimuli: {args.stimuli} ({len(pos)} positive / {len(neg)} negative)")
+
     print(f"model: {args.model}")
-    p = ConceptProbe(args.model, layer_frac=args.layer_frac, four_bit=args.four_bit).fit()
+    p = ConceptProbe(args.model, layer_frac=args.layer_frac, four_bit=args.four_bit).fit(pos, neg)
     print(f"read layer: {p.layer} / {p.model.config.num_hidden_layers}")
-    print(f"valence separation: held-out Cohen's d = {p.effect_size():.3f} | in-sample AUROC = {p.auroc():.3f}")
+    print(f"{concept} separation: held-out Cohen's d = {p.effect_size():.3f} | in-sample AUROC = {p.auroc():.3f}")
     if args.steer:
+        if args.stimuli:
+            print("note: --steer readout uses valence probe words; interpret with care for a custom concept")
         alphas = [-6.0, -3.0, 0.0, 3.0, 6.0]
         readouts = []
         for a in alphas:
