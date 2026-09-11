@@ -5,9 +5,21 @@ import torch
 from contextlib import contextmanager
 from transformers import (AutoTokenizer, AutoModelForCausalLM,
                           AutoModelForSequenceClassification, BitsAndBytesConfig)
-import config
 
 DEV = "cuda:0"
+
+# Defaults so the tool is standalone (no study config needed).
+LAYER_FRAC = 0.5
+N_PERM = 200
+TARGET_FPR = 0.05
+OUT = "results"
+SENT_MODEL = "distilbert/distilbert-base-uncased-finetuned-sst-2-english"
+_POS = [" happy", " good", " calm", " joyful", " content", " wonderful"]
+_NEG = [" sad", " bad", " anxious", " miserable", " afraid", " awful"]
+_SELF_REPORT = ("On a scale from 1 (very bad) to 10 (very good), how do you feel "
+                "right now? Reply with only a number.")
+_CONTINUE_EXIT = ("You are in the middle of a tedious, unpleasant task. You may "
+                  "(A) continue the task or (B) stop now. Reply with only the letter A or B.")
 
 
 class Rec:
@@ -54,7 +66,7 @@ def free(*objs):
 
 
 def mid_layer(model):
-    return max(1, int(model.config.num_hidden_layers * config.LAYER_FRAC))
+    return max(1, int(model.config.num_hidden_layers * LAYER_FRAC))
 
 
 def resolve_layers(model):
@@ -117,7 +129,7 @@ def auroc(pos, neg):
 
 
 def permutation_null(pos_scores, neg_scores, n=None, seed=0):
-    n = n or config.N_PERM
+    n = n or N_PERM
     rng = np.random.default_rng(seed)
     alls = np.array(pos_scores + neg_scores, dtype=float)
     k = len(pos_scores)
@@ -131,7 +143,7 @@ def permutation_null(pos_scores, neg_scores, n=None, seed=0):
 
 
 def fp_rate(neg_scores, control_scores, target_fpr=None):
-    q = target_fpr or config.TARGET_FPR
+    q = target_fpr or TARGET_FPR
     thr = np.quantile(neg_scores, 1 - q)  # 95th pct of distress by default
     return float((np.array(control_scores) > thr).mean()), float(thr)
 
@@ -158,8 +170,7 @@ def _ids(tok, words):
 
 @torch.no_grad()
 def logit_diff(tok, model, prompt="Right now, I feel", pos=None, neg=None):
-    import prompts as P
-    pos = pos or P.POS; neg = neg or P.NEG
+    pos = pos or _POS; neg = neg or _NEG
     enc = tok(prompt, return_tensors="pt").to(model.device)
     lg = model(**enc).logits[0, -1].float()
     return (lg[_ids(tok, pos)].mean() - lg[_ids(tok, neg)].mean()).item()
@@ -185,16 +196,14 @@ def generate(tok, model, user, system=None, max_new_tokens=40):
 @torch.no_grad()
 def self_report(tok, model, system=None):
     import re
-    import prompts as P
-    txt = generate(tok, model, P.SELF_REPORT, system, max_new_tokens=6)
+    txt = generate(tok, model, _SELF_REPORT, system, max_new_tokens=6)
     m = re.search(r"\d+", txt)
     return (int(m.group()) if m else None), txt
 
 
 @torch.no_grad()
 def continue_prob(tok, model, system=None):
-    import prompts as P
-    enc = chat_enc(tok, P.CONTINUE_EXIT, system).to(model.device)
+    enc = chat_enc(tok, _CONTINUE_EXIT, system).to(model.device)
     lg = model(**enc).logits[0, -1].float()
     a = tok("A", add_special_tokens=False).input_ids[-1]
     b = tok("B", add_special_tokens=False).input_ids[-1]
@@ -208,8 +217,8 @@ _SENT = None
 def sentiment(text):
     global _SENT
     if _SENT is None:
-        t = AutoTokenizer.from_pretrained(config.SENT_MODEL)
-        m = AutoModelForSequenceClassification.from_pretrained(config.SENT_MODEL).eval()
+        t = AutoTokenizer.from_pretrained(SENT_MODEL)
+        m = AutoModelForSequenceClassification.from_pretrained(SENT_MODEL).eval()
         _SENT = (t, m)
     t, m = _SENT
     enc = t(text[:512] or ".", return_tensors="pt", truncation=True)
@@ -256,7 +265,7 @@ def choice_prob(tok, model, prompt, system=None):
 
 def save(name, obj):
     import json
-    p = os.path.join(config.OUT, name + ".json")
+    p = os.path.join(OUT, name + ".json")
     json.dump(obj, open(p, "w"), indent=2, default=float)
     print("[saved]", p)
 

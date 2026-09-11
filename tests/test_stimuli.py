@@ -7,12 +7,13 @@ Checks:
     proving the tool is not tied to our built-in valence set.
 Writes its temp files inside the repo dir (not /tmp) and cleans them up.
 
-Run from the repo root:  python test_stimuli.py
+Run:  python tests/test_stimuli.py
 """
-import os, json, csv
-from probe import ConceptProbe, load_stimuli
-
+import os, sys, json, csv
 HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.dirname(HERE)
+sys.path.insert(0, REPO)
+from valence_lens import ConceptProbe, load_stimuli
 POS = ["the meeting was scheduled for nine",
        "please submit the report by friday",
        "the function returns an integer value",
@@ -42,7 +43,7 @@ def main():
         pt, nt = load_stimuli(TMP_CSV_TL)
         assert pj == POS and nj == NEG, "JSON stimuli did not round-trip"
         assert pt == POS and nt == NEG, "text,label CSV did not parse correctly"
-        pc, nc = load_stimuli(os.path.join(HERE, "stimuli_example.csv"))
+        pc, nc = load_stimuli(os.path.join(REPO, "examples", "stimuli_example.csv"))
         assert len(pc) == len(nc) >= 5 and all(pc) and all(nc), "pos,neg CSV template failed to load"
         print("  [PASS] load_stimuli parses .json, text/label .csv, and pos/neg .csv")
 

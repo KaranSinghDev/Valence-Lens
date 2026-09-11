@@ -7,10 +7,12 @@ Confirms the tool runs on any HF model id (not just our configured ones):
 For each: fit() with default stimuli, and check the valence direction separates
 (in-sample AUROC high, held-out Cohen's d positive), score() shapes, and steering runs.
 
-Run from the repo root:  python test_probe.py
+Run:  python tests/test_probe.py
 """
-from probe import ConceptProbe
-import slib
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from valence_lens import ConceptProbe
+import valence_lens.core as slib
 
 
 def run(model_id):

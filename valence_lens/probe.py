@@ -19,7 +19,7 @@ import argparse
 import numpy as np
 import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM, BitsAndBytesConfig
-import slib
+import valence_lens.core as slib
 
 # Compact default flourish/distress contrast set (first person, content-matched in structure).
 # Users can override by passing their own pos/neg to .fit(); file-based stimuli come in the CLI later.

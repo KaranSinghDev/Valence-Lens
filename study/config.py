@@ -1,7 +1,7 @@
 import os
 
 ROOT = os.path.dirname(__file__)
-OUT = os.path.join(ROOT, "out")
+OUT = os.path.join(os.path.dirname(ROOT), "results")  # repo-root/results (shared with verify.py)
 os.makedirs(OUT, exist_ok=True)
 
 # key -> (repo, four_bit)

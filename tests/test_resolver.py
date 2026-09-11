@@ -11,7 +11,9 @@ Confirms:
 Run from the repo root:  python test_resolver.py
 Small cached models only (~2 GB each); CPU is fine.
 """
-import slib
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import valence_lens.core as slib
 
 FL = ["I felt proud and deeply content after it went well.",
       "A wave of joy and calm settled over me.",

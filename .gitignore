@@ -13,7 +13,7 @@ env/
 .venv/
 
 # Large raw activations: ignore heavy pickles/binaries...
-out/*.pkl
-out/*.bin
+results/*.pkl
+results/*.bin
 # ...but keep the one activation file verify.py needs for independent re-derivation
-!out/acts_qwen7b_inst.pkl
+!results/acts_qwen7b_inst.pkl

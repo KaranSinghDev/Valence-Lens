@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Recompute every headline number from saved outputs and check it against the paper.
-Run from the repo root (expects out/*.json and out/acts_qwen7b_inst.pkl):  python verify.py
+Run from the repo root (expects results/*.json and results/acts_qwen7b_inst.pkl):  python verify.py
 Dependencies: numpy, torch (torch only to load the saved activation tensors).
 """
 import os, json, pickle
 import numpy as np
 
-OUT = "out"
+OUT = "results"
 L = 14  # pre-registered read layer
 
 
