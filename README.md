@@ -33,6 +33,8 @@ Honest limit: this is an operationalized signal, a measurable internal correlate
 
 Valence Lens works on any Hugging Face causal language model, on any architecture, on GPU or CPU. It needs none of our data.
 
+The fastest way to try it, with no install, is the Colab notebook `valence_lens_colab.ipynb` (open it in Google Colab and run the cells).
+
 ```bash
 pip install torch transformers accelerate numpy
 
