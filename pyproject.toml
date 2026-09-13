@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "valence-lens"
+version = "0.1.0"
+description = "Read a linear valence (or any bipolar concept) direction from any Hugging Face causal LM."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Karan Singh", email = "karansingh25822@gmail.com" }]
+keywords = ["interpretability", "ai-welfare", "activation-steering", "probing", "llm"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Science/Research",
+]
+dependencies = [
+    "torch",
+    "transformers>=4.46",
+    "accelerate>=1.0",
+    "numpy",
+]
+
+[project.optional-dependencies]
+quant = ["bitsandbytes>=0.44"]      # for --4bit loading of larger models
+study = ["scikit-learn", "scipy", "matplotlib", "pandas", "datasets",
+         "huggingface_hub", "sentencepiece", "protobuf"]
+
+[project.scripts]
+valence-lens = "valence_lens.probe:main"
+
+[project.urls]
+Repository = "https://github.com/KaranSinghDev/Valence-Lens"
+
+[tool.setuptools]
+packages = ["valence_lens"]

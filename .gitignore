@@ -17,3 +17,8 @@ results/*.pkl
 results/*.bin
 # ...but keep the one activation file verify.py needs for independent re-derivation
 !results/acts_qwen7b_inst.pkl
+
+# Packaging / build artifacts
+*.egg-info/
+build/
+dist/

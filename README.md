@@ -24,11 +24,11 @@ This is an operationalized signal, not proof of real subjective experience.
 Works on any Hugging Face causal LM, on any architecture, on GPU or CPU, and needs none of my data. The fastest way, with no install, is to open `examples/valence_lens_colab.ipynb` in Google Colab.
 
 ```bash
-pip install torch transformers accelerate numpy
+pip install git+https://github.com/KaranSinghDev/Valence-Lens.git
 
-python -m valence_lens --model Qwen/Qwen2.5-0.5B-Instruct
-python -m valence_lens --model gpt2 --steer
-python -m valence_lens --model <any-hf-id> --stimuli mypairs.csv --concept honesty
+valence-lens --model Qwen/Qwen2.5-0.5B-Instruct
+valence-lens --model gpt2 --steer
+valence-lens --model <any-hf-id> --stimuli mypairs.csv --concept honesty
 ```
 
 ```python
